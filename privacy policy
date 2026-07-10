@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - DailyPnL</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased font-sans">
+
+    <div class="max-w-3xl mx-auto px-4 py-12 md:py-20">
+        
+        <!-- Header -->
+        <header class="border-b border-gray-200 pb-8 mb-8">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-2">Privacy Policy for DailyPnL</h1>
+            <p class="text-sm text-gray-500">Last Updated: July 10, 2026</p>
+        </header>
+
+        <!-- Content -->
+        <main class="prose prose-gray max-w-none space-y-6">
+            
+            <p class="text-lg leading-relaxed text-gray-600">
+                <strong>Optimistic64]</strong> ("we," "our," or "us") operates the <strong>DailyPnL</strong> mobile application (the "App"). We are committed to protecting your privacy and ensuring you have a safe experience while managing your financial data.
+            </p>
+            
+            <p class="leading-relaxed text-gray-600">
+                This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use DailyPnL. Please read it carefully. If you do not agree with the terms of this privacy policy, please do not access the application.
+            </p>
+
+            <hr class="border-gray-200 my-8">
+
+            <!-- Section 1 -->
+            <section>
+                <h2 class="text-2xl font-bold text-gray-900 mb-4">1. Information We Collect and How We Use It</h2>
+                <p class="mb-4 text-gray-600">DailyPnL is designed to process your data <strong>locally on your device</strong> to ensure maximum privacy. Below are the specific types of data the App interacts with:</p>
+                
+                <div class="space-y-4 pl-4 border-l-2 border-indigo-500">
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-900">A. Financial SMS and Notification Data</h3>
+                        <p class="text-gray-600 mt-1">To automate your expense and profit tracking, the App requires permission to read incoming banking SMS messages and system notification alerts.</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-1 text-gray-600">
+                            <li><strong>What we access:</strong> Text content from financial institutions, banks, or payment gateways (e.g., transaction amounts, merchant names).</li>
+                            <li><strong>How it's used:</strong> To automatically log income, profit, and expense entries and display them on your dashboard.</li>
+                            <li><strong>Data Processing:</strong> <span class="bg-indigo-50 text-indigo-700 px-1 rounded font-medium">All SMS and notification parsing happens locally on your mobile device.</span> This data is never uploaded, transferred, or stored on external servers.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-900">B. Device Permissions</h3>
+                        <p class="text-gray-600 mt-1">To provide its core features, the App may request the following permissions:</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-1 text-gray-600">
+                            <li><strong>SMS/Notification Listener Permissions:</strong> Used solely to identify and extract financial transaction logs.</li>
+                            <li><strong>Biometric Authentication:</strong> Used to secure your application (fingerprint/face unlock). Biometric data is handled entirely by your device’s secure operating system; the App never accesses or stores your actual biometric prints.</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-900">C. Local Database Storage</h3>
+                        <p class="text-gray-600 mt-1">All your logged transactions, categories, and historical financial entries are stored in a secure local database on your own device.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2 -->
+            <section class="pt-4">
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">2. Data Sharing and Third-Party Disclosure</h2>
+                <p class="text-gray-600">
+                    <strong>We do not sell, trade, rent, or share your financial or personal data with third parties.</strong>
+                </p>
+                <p class="text-gray-600 mt-2">
+                    Because your financial records stay on your local device, we have no access to your data, and consequently, we cannot share it with anyone else.
+                </p>
+            </section>
+
+            <!-- Section 3 -->
+            <section class="pt-4">
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">3. Data Security</h2>
+                <p class="text-gray-600">We implement industry-standard security measures to protect your local financial data:</p>
+                <ul class="list-disc pl-5 mt-2 space-y-1 text-gray-600">
+                    <li><strong>Device Security:</strong> We utilize your device's built-in secure hardware via biometric locking features to prevent unauthorized access to the App layout.</li>
+                    <li><strong>No Cloud Transfers:</strong> By eliminating cloud databases, your financial profile is protected from remote server hacks or data breaches.</li>
+                </ul>
+            </section>
+
+            <!-- Section 4 -->
+            <section class="pt-4">
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">4. Children’s Privacy</h2>
+                <p class="text-gray-600">
+                    Our App does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we can take necessary actions.
+                </p>
+            </section>
+
+            <!-- Section 5 -->
+            <section class="pt-4">
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">5. Changes to This Privacy Policy</h2>
+                <p class="text-gray-600">
+                    We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top. You are advised to review this Privacy Policy periodically for any changes.
+                </p>
+            </section>
+
+            <!-- Section 6 -->
+            <section class="pt-4 bg-gray-100 p-6 rounded-xl border border-gray-200">
+                <h2 class="text-2xl font-bold text-gray-900 mb-3">6. Contact Us</h2>
+                <p class="text-gray-600 mb-4">If you have any questions or suggestions about this Privacy Policy, do not hesitate to contact us at:</p>
+                <ul class="space-y-2 text-gray-700 font-medium">
+                    <li>📧 Email: <span class="text-indigo-600 font-normal">prooo5880@gmail.com</span></li>
+                    <li>👤 Developer Name: <span class="text-indigo-600 font-normal">Optimistic64</span></li>
+                </ul>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="mt-16 pt-8 border-t border-gray-200 text-center text-xs text-gray-400">
+            &copy; 2026 MoneyManager. All rights reserved.
+        </footer>
+
+    </div>
+
+</body>
+</html>
